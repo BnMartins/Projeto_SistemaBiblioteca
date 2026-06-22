@@ -83,7 +83,7 @@ A aplicação segue uma arquitetura em camadas simples, separando **domínio** (
 ## 📁 Estrutura de Pastas
 
 ```
-Sistema_Biblioteca/
+Projeto_SistemaBiblioteca/
 ├── src/
 │   ├── Main/
 │   │   └── SistemaBibliotecaMain.java   # Ponto de entrada e menu interativo
@@ -98,7 +98,7 @@ Sistema_Biblioteca/
 │       ├── LivroService.java            # CRUD de livros
 │       └── EmprestimoService.java       # Empréstimos, devoluções e multas
 ├── .gitignore
-├── Sistema_Biblioteca.iml
+├── Projeto_SistemaBiblioteca.iml
 └── README.md
 ```
 
@@ -125,16 +125,16 @@ javac -version
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/BnMartins/Sistema_Biblioteca.git
+   git clone https://github.com/BnMartins/Projeto_SistemaBiblioteca.git
    ```
-2. Abra o projeto no IntelliJ IDEA (`File → Open → Sistema_Biblioteca.iml`)
+2. Abra o projeto no IntelliJ IDEA (`File → Open → Projeto_SistemaBiblioteca.iml`)
 3. Navegue até `src/Main/SistemaBibliotecaMain.java`
 4. Clique com o botão direito → **Run 'SistemaBibliotecaMain.main()'**
 
 ### Via linha de comando
 
 ```bash
-cd Sistema_Biblioteca/src
+cd Projeto_SistemaBiblioteca/src
 
 # Compilar
 javac -encoding UTF-8 Main/SistemaBibliotecaMain.java dominio/*.java servico/*.java
